@@ -11,8 +11,8 @@
 
 ##  About Me
 
-**Information Systems** student at **Universitas Indonesia** (Faculty of Computer Science)  
-Passionate about **IT Product Management**, **Business**, and **Artificial Intelligence**          
+- **Information Systems** student at **Universitas Indonesia** (Faculty of Computer Science)  
+- Passionate about **IT Product Management**, **Business**, and **Artificial Intelligence**          
 
 ---
 
