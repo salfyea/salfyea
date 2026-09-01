@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=EC4899&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Information+Systems+Student+%40+Universitas+Indonesia;Product+Management+%26+Business+Enthusiast;AFS+Global+STEM+Academies"
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=EC4899&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Information+Systems+Student+%40+Universitas+Indonesia;Product+Management+%26+Business+Enthusiast;AFS+Global+STEM+Academies+Alumni"
     alt="Introduction to Salfyea"
   />
 </div>
