@@ -1,46 +1,8 @@
-# Hi, I'm Salfyea!
-
 <div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=EC4899&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Information+Systems+Student+%40+Universitas+Indonesia;Product+Management+%26+Business+Enthusiast;AFS+Global+STEM+Academies+Alumni"
-    alt="Introduction to Salfyea"
-  />
+<img src="./assets/hero_top.gif" alt="Salfyea, Information Systems at Universitas Indonesia" width="100%" align="top">
+<img src="./assets/hero_bot.gif" alt="Three low-poly cats in a sunny flooded town with koi in clear water" width="100%" align="top">
+<a href="https://instagram.com/salwaalfptr"><img src="./assets/link-instagram.gif" alt="Instagram" width="25%" align="top"></a><a href="https://www.tiktok.com/@salfyeaz"><img src="./assets/link-tiktok.gif" alt="TikTok" width="25%" align="top"></a><a href="https://www.linkedin.com/in/salwa-alifia-putri/"><img src="./assets/link-linkedin.gif" alt="LinkedIn" width="25%" align="top"></a><a href="https://salwa-alifia-portofolio.vercel.app"><img src="./assets/link-portfolio.gif" alt="Portfolio" width="25%" align="top"></a>
+<img src="./assets/city.gif" alt="GitHub activity over the last 52 weeks" width="100%" align="top">
+<a href="https://pantulaut.vercel.app"><img src="./assets/op-1.gif" alt="PantuLaut: WebGIS that reads sea level from satellite signal reflections" width="50%" align="top"></a><a href="https://otwptn.com"><img src="./assets/op-2.gif" alt="OtwPTN, co-founder: prep platform for public university admission without a test" width="50%" align="top"></a>
+<img src="./assets/stack_footer.gif" alt="Toolkit: Python, Java, C, Dart, SQLite, Supabase, ESP32, STM32" width="100%" align="top">
 </div>
-
-
-
-##  About Me
-
-- **Information Systems** student at **Universitas Indonesia** (Faculty of Computer Science)  
-- Passionate about **IT Product Management**, **Business**, and **Artificial Intelligence**          
-
----
-
-## Tech Stack
-
-### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-
-### 🗄️ Databases & Backend
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-### 🔧 Embedded Systems
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234C?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-
----
-
-## Let's connect and collaborate on exciting projects! 🚀
-
-<div align="center">
-  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/salwaalfptr)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@salfyeaz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salwa-alifia-putri/)
-
-</div>
-
-
