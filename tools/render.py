@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS, FONT = ROOT / "assets", Path(__file__).parent / "fonts" / "Nunito.ttf"
 N, FRAME_MS, TAU = 24, 125, math.tau
 
-W, HERO_H, LINK_H, CITY_H, CARD_H, STACK_H = 840, 560, 104, 228, 142, 262
+W, HERO_H, LINK_H, CITY_H, CARD_H, STACK_H = 840, 560, 104, 228, 142, 206
 LINK_Y, CITY_Y = HERO_H, HERO_H + LINK_H
 CARD_Y = CITY_Y + CITY_H
 STACK_Y = CARD_Y + CARD_H
@@ -38,7 +38,6 @@ STACK = [
     ("Languages", ["Python", "Java", "C", "Dart"], BLUE),
     ("Databases", ["SQLite", "Supabase"], TEAL),
     ("Embedded", ["ESP32", "STM32"], CORAL),
-    ("Studying", ["Information Systems, Universitas Indonesia"], LEAF),
 ]
 # Positions on the 1536x1024 artwork.
 WATER = [(620, 482), (722, 425), (960, 372), (1085, 392), (1130, 450), (1205, 570), (1240, 645), (1335, 720),
@@ -369,7 +368,7 @@ def interface(page, stats, t):
         d.text((box[2] - 42, y + 93), action, font=font(14, 900), fill=accent, anchor="ra")
         arrow(d, box[2] - 34 + round(3 * math.sin(TAU * t * 2)), y + 103, accent)
 
-    frost(page, (24, STACK_Y + 8, 816, STACK_Y + 214))
+    frost(page, (24, STACK_Y + 8, 816, STACK_Y + 178))
     d = ImageDraw.Draw(page)
     d.text((48, STACK_Y + 20), "Toolkit", font=font(23, 900), fill=NAVY)
     index = 0
@@ -384,8 +383,6 @@ def interface(page, stats, t):
             d.text((x + 14, y + 4), item, font=font(15, 800), fill=mix(NAVY, WHITE, lit))
             x += width + 40
             index += 1
-    d.text((420, H - 26), "thanks for stopping by  •  stats refresh daily", font=font(14, 800), fill=WHITE,
-           anchor="mm", stroke_width=2, stroke_fill=(36, 100, 146))
 
 
 def main():
