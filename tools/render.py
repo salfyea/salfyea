@@ -350,7 +350,7 @@ def interface(page, stats, t):
 
     cards = [((24, CARD_Y + 8, 412, STACK_Y - 8), "PantuLaut", ["WebGIS that reads sea level", "from satellite reflections."],
               "WebGIS", "visit site", TEAL),
-             ((428, CARD_Y + 8, 816, STACK_Y - 8), "OtwPTN", ["Non-test (SNBP) admission prep", "for Indonesian public universities."],
+             ((428, CARD_Y + 8, 816, STACK_Y - 8), "OtwPTN", ["Admission prep platform for", "Indonesian public universities."],
               "Co-Founder", "otwptn.com", CORAL)]
     for i, (box, title, lines, language, action, accent) in enumerate(cards):
         frost(page, box)
